@@ -153,7 +153,7 @@ U 档里有 106 条 AI 目录，只收 AI 产品，非 AI 项目整段跳过。�
 | 53 | Mssg.me | https://mssg.me/ | 注册 | 免费档 | 即时 | 同 Linktree。 |
 | 54 | StackShare | https://stackshare.io/ | 登录 | 免费 | 即时 | 2026-11-07 实测 /tools/new 跳首页，Sign in 按钮点击无响应、无弹窗无跳转，登录入口失效，未投。 |
 | 55 | Grokipedia | https://grokipedia.com/ | 注册 | 免费 | 人工 | 需已有足够公开资料支撑条目，早期产品基本建不起来。 |
-| 56 | RankInPublic | https://rankinpublic.xyz | 待核验 | 免费 | 未知 | 2026-11-07 已提交：Google 登录（自有账号）。表单 4 步：URL/名称/短长描述→自动官网截图→分类（至少 3 个，AI 建议 10 选… |
+| 56 | RankInPublic | https://rankinpublic.xyz/agents | 免登录 API（DR 55） | 免费（nofollow；徽章或社媒提及免费 dofollow；可选 $39） | 即时 | 支持免账号免 API Key 的公开 JSON 接口 `POST https://rankinpublic.xyz/api/agent/submit`（文档 `/llms.txt`），提交即生成永久页面，无需 Google 登录或 4 步表单。 |
 | 57 | startupbase.io | https://startupbase.io/launch | 邮箱 OTP | 免费（档位未公开） | 未知 | 2026-11-07 已提交：前置「投票 3 次 + 评论 1 条」后才开放提交；标签默认带 Video Editing 已删，补 open source… |
 | 58 | 9sites.net | https://www.9sites.net/addurl.php | 免账号 | 免费（Premium $15.95） | 人工 | 表单可填，确认页要 5 位图片验证码（必须人工，2026-11-07 已由用户输入并提交成功）；分类细（Computers » Multimedia）；提… |
 | 59 | FileHorse | https://www.filehorse.com/contact/ | 邮件/联系表单 | 免费 | 编辑审核 + VirusTotal 检测 | 无自助表单，走 contact 发 “Program submission”。要提供程序名/版本、官网、许可证、安装包直链；Cloudflare 挑战页等… |
